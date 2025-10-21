@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header {
+    display: flex;
+    align-items: center;
+}
+.logo{
+    
+    width: 300px;
+}
+h1{
+    
+}
+.nav_header{
+    display: flex;
+    list-style-type: none;   
+}
+.morning_pic{
+    width: 300px;
+}
+.evening_pic{
+    width: 300px;
+}

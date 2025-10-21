@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Дневник дня</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">📔 Дневник дня</div>
+        <div class="day-navigation">
+            <button>←</button>
+            <span class="current-date">10 октября 2024</span>
+            <button>→</button>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Утренний блок -->
+        <section class="morning-section active">
+            <h2>🌅 Настрой свой день</h2>
+            <div class="mood-selector">
+                <div class="music-selector">🎵 Выбрать музыку</div>
+                <div class="image-selector">🖼️ Выбрать образ дня</div>
+            </div>
+            <textarea placeholder="Какие планы на сегодня?"></textarea>
+            <button class="start-day">Начать день</button>
+        </section>
+
+        <!-- Вечерний блок -->
+        <section class="evening-section">
+            <h2>🌇 Подведи итоги</h2>
+            <div class="mood-selector">
+                <div class="music-selector">🎵 Фактическое настроение</div>
+                <div class="image-selector">🖼️ Как прошел день</div>
+            </div>
+            <textarea placeholder="Что удалось сегодня?"></textarea>
+            <div class="photo-upload">➕ Добавить фото дня</div>
+            <button class="finish-day">Завершить день</button>
+        </section>
+    </main>
+
+    <aside class="sidebar">
+        <div class="calendar">📅 Календарь</div>
+        <div class="stats">📊 Статистика</div>
+    </aside>
+</body>
+</html>
